@@ -336,7 +336,7 @@ def panel_c(ax, x0, y0, w):
         ('closed form', C_MODEL, glyph_branches, ['$\\mathbf{I}_\\infty=\\mathbf{\\Gamma}^{-1}\\mathbf{J}_{ss}$', 'no simulation or perturbation']),
         ('readouts', C_MAG, glyph_share, ['total violation $I^{\\mathrm{RMS}}_{\\mathrm{tot}}$;  $\\rho_{\\mathrm{brk}}$',
                                           'flux $\\tilde{J}_{A\\to B}$;  response $\\boldsymbol{\\chi}_\\infty$']),
-        ('applications', C_APP, glyph_subjects, ['brain: Figs. 2, 3 (HCP, sleep)', 'markets: Figs. 4, 5 (equities)']),
+        ('applications', C_APP, glyph_subjects, ['brain: fMRI (HCP tasks, sleep)', 'markets: equity panels']),
     ]
     gap = 5.0
     sw = (w - 3 * gap) / 4

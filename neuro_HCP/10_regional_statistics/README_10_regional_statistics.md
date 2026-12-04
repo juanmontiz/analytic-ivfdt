@@ -7,7 +7,7 @@
 | **Input** | `FDT_Metrics_HCP/Subjects/Ivar_metrics_Subjects_<TASK>_..._Tau_[3]_..._nstarts_[10]_..._dk62.mat` (from `04_compute_metrics`); `Hopf_params_subjects_dk62/Hopf_Params_Subjects_<TASK>_...mat` (only to evaluate $\tilde{\mathbf J}_{ss}$ in closed form); `dk62_labels_YEO7.csv` |
 | **Output** | `output/Ceff1_Tau3_subject_var/`: `regional_Itot_REST1_vs_tasks.csv` (+`_summary.csv`), `block_Imag_REST1_vs_tasks.csv`, `block_Jflux_REST1_vs_tasks.csv`, `block_REST1_vs_tasks_summary.csv`, `regional_statistics_REST1_vs_tasks.npz`, `summary_10_regional_statistics_HCP.md`, two PNG + PDF figures |
 | **Depends on** | `fdt.ivfdt_metrics`, `fdt.yeo7`, `fdt.plot_config`, `scipy.stats`, `statsmodels` |
-| **Downstream** | `Figures_main_SM/Figure_SM_15/make_figSM15.py` (panel d) |
+| **Downstream** | `../../figures/Figure_SM_5/make_figSM5.py` (panel d) |
 
 ## 1. Quantities
 

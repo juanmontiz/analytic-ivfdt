@@ -1,4 +1,4 @@
-"""Figure SM2: goodness of fit of the linearised Hopf/OU model, HCP (left) and
+"""Supplementary Figure 2: goodness of fit of the linearised Hopf/OU model, HCP (left) and
 wake/sleep (right).
 
   a,b  per-subject Pearson r between empirical and model FC (lag 0) and lagged

@@ -1,4 +1,4 @@
-"""Figure SM15 (draft): regional statistics of the IV-FDT violation.
+"""Supplementary Figure 5: regional statistics of the IV-FDT violation.
 
   a  W vs N3: rank-biserial r of the node total I_tot(i) per DK62 region (unpaired
      Mann-Whitney, n = 15 vs 15; r > 0 means N3 > W) on the inflated fsaverage5 cortex,

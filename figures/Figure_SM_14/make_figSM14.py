@@ -1,4 +1,4 @@
-"""Figure SM13: node-level crisis profiles of the market panels, complete (all tickers,
+"""Supplementary Figure 14: node-level crisis profiles of the market panels, complete (all tickers,
 all signals) and robustness of the structural / exogenous split of Fig. 5.
 
 1985 panel, Fig. 5 settings (pre-onset 3 months, baseline 24 months):

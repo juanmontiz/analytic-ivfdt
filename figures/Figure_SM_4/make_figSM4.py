@@ -1,4 +1,4 @@
-"""Figure SM4: symmetrised-coupling null model for the antisymmetric part, HCP (left)
+"""Supplementary Figure 4: symmetrised-coupling null model for the antisymmetric part, HCP (left)
 and wake/sleep (right).
 
 Null: each subject's fitted C_eff is symmetrised, synthetic data are simulated from

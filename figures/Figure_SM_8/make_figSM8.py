@@ -1,4 +1,4 @@
-"""Figure SM7: directed between-network flux for the six HCP tasks not shown in Fig. 3.
+"""Supplementary Figure 8: directed between-network flux for the six HCP tasks not shown in Fig. 3.
 
 For LANGUAGE, RELATIONAL, WM, EMOTION, GAMBLING and MOTOR (order of Fig. 2):
   left   heatmap of the subject-median z-scored stationary current, Yeo7 blocks,

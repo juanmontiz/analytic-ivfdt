@@ -1,4 +1,4 @@
-"""Figure SM8: parcel-level consistency of the significant block flux, HCP (left) and
+"""Supplementary Figure 9: parcel-level consistency of the significant block flux, HCP (left) and
 wake/sleep (right).
 
 For every Yeo7 network pair whose block flux is significant (sign-flip test, p < 0.05),

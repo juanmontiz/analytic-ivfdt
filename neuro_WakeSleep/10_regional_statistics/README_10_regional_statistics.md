@@ -7,7 +7,7 @@
 | **Input** | `FDT_Metrics_WakeSleep/Subjects/Ivar_metrics_Subjects_{W,N3}_..._Tau_[1]_..._nstarts_[10]_..._dk62.mat` (from `04_compute_metrics`); `Hopf_params_subjects_WakeSleep/Hopf_Params_Subjects_{W,N3}_...mat` (fitted parameters, only to evaluate $\tilde{\mathbf J}_{ss}$ in closed form); `00_TS_and_Hopf_parameters_WakeSleep_dk62/0_TS_raw_WakeSleep_dk62/TS_{W,N3}_dk62_min200.mat` (participant numbers); `dk62_labels_YEO7.csv` |
 | **Output** | `output/Ceff1_Tau1_subject_var/`: CSV tables, `regional_statistics_W_vs_N3.npz`, `summary_10_regional_statistics_WakeSleep.md`, two PNG + PDF figures |
 | **Depends on** | `fdt.ivfdt_metrics` (`construct_matrix_A`, `check_Hurwitz_stability`, `solve_Vinf_from_Lyapunov`), `fdt.yeo7`, `fdt.plot_config`, `scipy.stats`, `statsmodels` |
-| **Downstream** | `../../figures/Figure_SM_15/make_figSM15.py` (panels a–c) |
+| **Downstream** | `../../figures/Figure_SM_5/make_figSM5.py` (panels a–c) |
 
 ## 1. Quantities
 

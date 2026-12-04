@@ -1,4 +1,4 @@
-"""Figure SM5: network-level magnitude of the IV-FDT, HCP (left) and wake/sleep (right).
+"""Supplementary Figure 6: network-level magnitude of the IV-FDT, HCP (left) and wake/sleep (right).
 
   a,b  Yeo7 between-block magnitude I^mag_{A,B} (RMS of the variance-normalised
        IV-FDT over rows in A, columns in B), subject mean; shared colour scale

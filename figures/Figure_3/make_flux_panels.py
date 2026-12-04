@@ -1,4 +1,4 @@
-"""Re-plot the Figure 3 flux panels (3a1-3d2) in the style of Supplementary Fig. 7.
+"""Re-plot the Figure 3 flux panels (3a1-3d2) in the style of Supplementary Fig. 8.
 
   heat maps (3a1 3b1 3c1 3d1): subject-median J_tilde_{A->B} (row A, column B; positive:
       A drives B), symmetric colour scale shared within each dataset (SCALE_GROUPS:
@@ -6,8 +6,8 @@
       permutation test (p >= 0.05)
   chords (3a2 3b2 3c2 3d2): same values as directed graphs, no significance mask; colour
       and width on the same shared scale; edges below 30 % of the panel's own maximum
-      hidden (as in Supplementary Fig. 7); drawn with the same proportions as
-      Supplementary Fig. 7 (small arrowheads, thin node outlines)
+      hidden (as in Supplementary Fig. 8); drawn with the same proportions as
+      Supplementary Fig. 8 (small arrowheads, thin node outlines)
 
 Data: J_flux_results.npz of 07_J_flux (HCP and WakeSleep), as make_chords.py.
 Output: panels_flux/<id>.pdf, then (as before)

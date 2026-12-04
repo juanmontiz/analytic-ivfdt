@@ -1,6 +1,6 @@
-"""Figure SM12: as Supplementary Fig. 11 for the 2015 panel (22 equities, 129 windows,
+"""Supplementary Figure 13: as Supplementary Fig. 12 for the 2015 panel (22 equities, 129 windows,
 2016-2026), which covers two of the five episodes: COVID-19 and the 2025 tariff crash.
-The 1985 panel (Supplementary Fig. 11) is overlaid in grey for comparison.
+The 1985 panel (Supplementary Fig. 12) is overlaid in grey for comparison.
 
 Rows a-e as in SM11: I_tot^RMS, I_self^RMS, I_cross^RMS, I_skew^RMS (each divided by
 the median over its own panel's full record; log axis, shared per row) and rho_brk.

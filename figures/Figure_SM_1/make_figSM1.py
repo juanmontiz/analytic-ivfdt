@@ -1,4 +1,4 @@
-"""Figure SM1: stationarity of the BOLD series, HCP (left) and wake/sleep (right).
+"""Supplementary Figure 1: stationarity of the BOLD series, HCP (left) and wake/sleep (right).
 
   a,b  unit-root / KPSS scores per condition (parcel scores averaged over subjects
        and parcels) and fraction of parcel series declared stationary (consensus:

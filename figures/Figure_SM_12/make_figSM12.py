@@ -1,4 +1,4 @@
-"""Figure SM11: all global IV-FDT components across the five market stress episodes,
+"""Supplementary Figure 12: all global IV-FDT components across the five market stress episodes,
 1985 panel (12-month windows, 1-month step, values at the window end).
 
 Columns: Black Monday 1987, dot-com, Global Financial Crisis, COVID-19, 2025 tariff

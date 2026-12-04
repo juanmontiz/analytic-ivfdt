@@ -1,4 +1,4 @@
-"""Figure SM3: choice of the fitting lag tau (HCP).
+"""Supplementary Figure 3: choice of the fitting lag tau (HCP).
 
   a-c  empirical, no fit (REST1, 60 subjects): correlation between FC and the lagged
        covariance C(tau); antisymmetric fraction ||A||/||S|| of C(tau); antisymmetric

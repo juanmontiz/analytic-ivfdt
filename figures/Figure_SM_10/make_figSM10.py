@@ -1,4 +1,4 @@
-"""Figure SM9: stationarity of the market window series; 1985 panel (left, used in
+"""Supplementary Figure 10: stationarity of the market window series; 1985 panel (left, used in
 Figs. 4-5) and 2015 panel (right, composition check).
 
 Tests per equity and window, on the filtered window series that are fitted, at

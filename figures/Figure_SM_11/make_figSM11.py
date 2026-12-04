@@ -1,4 +1,4 @@
-"""Figure SM10: goodness of fit and held-out validation of the market window fits;
+"""Supplementary Figure 11: goodness of fit and held-out validation of the market window fits;
 1985 panel (left, used in Figs. 4-5) and 2015 panel (right, composition check).
 
   a,b  goodness of fit per window: Pearson r between empirical and model zero-lag

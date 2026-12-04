@@ -1,4 +1,4 @@
-"""Figure SM14: rho_brk against a model-free irreversibility index (INSIDEOUT), HCP.
+"""Supplementary Figure 15: rho_brk against a model-free irreversibility index (INSIDEOUT), HCP.
 
   a  INSIDEOUT non-reversibility I(T) against the total violation I_tot^RMS
   b  I(T) against rho_brk

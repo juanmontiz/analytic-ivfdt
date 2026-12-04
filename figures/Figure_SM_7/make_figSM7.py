@@ -1,4 +1,4 @@
-"""Figure SM6: influence and susceptibility, decoding of conditions, and perturbability.
+"""Supplementary Figure 7: influence and susceptibility, decoding of conditions, and perturbability.
 
   a    influence |P^gen| vs susceptibility |S^gen|, network medians per condition
        (HCP circles, W/N3 squares)

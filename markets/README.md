@@ -257,7 +257,7 @@ Does not rerun the sliding-window analysis. Loads the main notebook's saved `.np
 ### **Data Sources**
 
 - **NYSE/NASDAQ Stocks (financial):** S&P 500 constituents. Curated ticker panels of 11 or 22 cross-sector stocks across four historical start dates (`TICKERS_1985_*`, `TICKERS_1995_*`, `TICKERS_2005_*`, `TICKERS_2015_*`) are provided by `0_load_financial_data.py`, plus the full 503-ticker `ALL_TICKERS` universe.
-  - Data: downloaded from Yahoo Finance via `yfinance` (requires `pip install yfinance`) by `0_load_financial_data.py`, cached locally in `data/`. Adjusted prices are revised by the provider over time, so a fresh download may differ slightly from the cached copy used in the paper; the derived sliding-window results used for the figures are on Zenodo (DOI: `ZENODO_DOI_PLACEHOLDER`, see the top-level README).
+  - Data: downloaded from Yahoo Finance via `yfinance` (requires `pip install yfinance`) by `0_load_financial_data.py`, cached locally in `data/`. Adjusted prices are revised by the provider over time, so a fresh download may differ slightly from the cached copy used in the paper; the derived sliding-window results used for the figures are on Zenodo (DOI: [10.5281/zenodo.24835553](https://doi.org/10.5281/zenodo.24835553), see the top-level README).
   - Sector classification: GICS sectors, embedded in `SECTOR_MAP`
 
 ### **Raw $\mathbf{I}_\infty$, not variance-normalised**

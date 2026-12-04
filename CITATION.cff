@@ -38,6 +38,10 @@ authors:
     affiliation: "Computational and Theoretical Neuroscience Lab, Institut de Recerca Sant Joan de Déu (IRSJD), Esplugues de Llobregat, Spain"
     orcid: "https://orcid.org/0000-0002-8995-7583"
 license: MIT
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24835553"
+    description: "Derived data (fitted parameters, IV-FDT metrics, figure source data)"
 repository-code: "https://github.com/juanmontiz/analytic-ivfdt"
 version: "0.1.0"
 date-released: "2026-12-04"   # update on tagged release

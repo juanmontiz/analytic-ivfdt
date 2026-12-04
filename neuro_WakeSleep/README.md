@@ -28,7 +28,7 @@ pipeline is self-contained. Install the dependencies in a separate environment:
   [10.5281/zenodo.14508469](https://doi.org/10.5281/zenodo.14508469) (group-average DBS80
   matrix from multi-shell dMRI of 32 HCP participants; the 62 cortical regions are used).
 - **Derived data** (fitted Hopf parameters, per-subject IV–FDT metrics, figure source
-  data) are on Zenodo (DOI: `ZENODO_DOI_PLACEHOLDER`); with them every stage from `01`
+  data) are on Zenodo (DOI: [10.5281/zenodo.24835553](https://doi.org/10.5281/zenodo.24835553)); with them every stage from `01`
   onwards runs without the restricted time series.
 
 Expected locations (all relative to this folder):

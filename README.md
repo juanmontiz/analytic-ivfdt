@@ -7,6 +7,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Python ≥ 3.10](https://img.shields.io/badge/python-%E2%89%A5%203.10-3776AB.svg?logo=python&logoColor=white)](#installation)
 [![Paper](https://img.shields.io/badge/paper-in%20preparation-lightgrey.svg)](#citation)
+[![Data DOI](https://img.shields.io/badge/data%20DOI-10.5281%2Fzenodo.24835553-1682D4.svg)](https://doi.org/10.5281/zenodo.24835553)
 
 </div>
 
@@ -113,7 +114,7 @@ No data are stored in this repository.
 | HCP DK62-parcellated BOLD time series (968 subjects; REST1 + 7 tasks) **and** structural connectivity `SC_dk62HARDIFULL.mat` / `SC_dk62HARDI.npy` | Zenodo deposit of Roffet, Deco, Delrieux & Patow, *Sci. Rep.* **15**, 41005 (2025), doi:[10.1038/s41598-025-24702-4](https://doi.org/10.1038/s41598-025-24702-4); data DOI [10.5281/zenodo.14508469](https://doi.org/10.5281/zenodo.14508469). The SC is a group-average DBS80 matrix from multi-shell diffusion MRI of 32 HCP participants; its 62 cortical regions are used. HCP Data Use Terms apply. | `$FDT_DATA_ROOT` (default `neuro_HCP/data/HCP_DK62/`), then `neuro_HCP/setup_data_links.sh`; see `neuro_HCP/README.md` |
 | Wake/N3 sleep fMRI time series (DK62) | Restricted; available from the original authors on request | `neuro_WakeSleep/00_TS_and_Hopf_parameters_WakeSleep_dk62/`; see `neuro_WakeSleep/README.md` |
 | Equity prices | Downloaded from Yahoo Finance with `yfinance` by `markets/0_load_financial_data.py` (ticker panels defined in that file). Adjusted prices are revised over time, so a fresh download may differ slightly from the cached copy used in the paper. | cached to `markets/data/` on first run |
-| Derived data: fitted Hopf and OU parameters, per-subject IV–FDT metrics, sliding-window results, figure source data | Zenodo, DOI: `ZENODO_DOI_PLACEHOLDER` | `neuro_HCP/Hopf_params_subjects_dk62/`, `neuro_HCP/FDT_Metrics_HCP/Subjects/`, `neuro_WakeSleep/Hopf_params_subjects_WakeSleep/`, `neuro_WakeSleep/FDT_Metrics_WakeSleep/Subjects/`, stage `output/` folders, `markets/Results_notebook_overlapping_windows_causal/` |
+| Derived data: fitted Hopf and OU parameters, per-subject IV–FDT metrics, sliding-window results, figure source data | Zenodo, DOI: [10.5281/zenodo.24835553](https://doi.org/10.5281/zenodo.24835553) | `neuro_HCP/Hopf_params_subjects_dk62/`, `neuro_HCP/FDT_Metrics_HCP/Subjects/`, `neuro_WakeSleep/Hopf_params_subjects_WakeSleep/`, `neuro_WakeSleep/FDT_Metrics_WakeSleep/Subjects/`, stage `output/` folders, `markets/Results_notebook_overlapping_windows_causal/` |
 | HCP fits at τ = 2 (reference lag of `neuro_HCP/12_tau_sensitivity/`) | Not deposited: rerun the stage-00 fitting with `--tau 2` | `neuro_HCP/Hopf_params_subjects_dk62/` |
 | Figure assets (standard third-party files, obtain separately) | AAL90 atlas NIfTI (standard AAL atlas); FreeSurfer `fsaverage` `lh.aparc.annot` / `rh.aparc.annot` (`$FREESURFER_HOME/subjects/fsaverage/label/`) | `figures/Figure_2/HCP_WakeSleep_Comparison/atlases/AAL90_atlas.nii`, `.../atlases/lh.aparc.annot`, `.../atlases/rh.aparc.annot` |
 

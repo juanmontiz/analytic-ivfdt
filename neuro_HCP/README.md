@@ -193,7 +193,7 @@ MAX_SUBJECTS = int(os.environ.get('FDT_MAX_SUBJECTS', '0')) or None
   participants, of which the 62 cortical (DK62) regions are used. Use of the HCP-derived
   data remains subject to the HCP Data Use Terms.
 - **Derived data (fits, metrics, figure source data)** are deposited on Zenodo
-  (DOI: `ZENODO_DOI_PLACEHOLDER`). Unpack them so that the fitted subject-level parameters
+  (DOI: [10.5281/zenodo.24835553](https://doi.org/10.5281/zenodo.24835553)). Unpack them so that the fitted subject-level parameters
   land in `Hopf_params_subjects_dk62/` and the per-subject IV–FDT metrics in
   `FDT_Metrics_HCP/Subjects/`; with these, every stage from `01` onwards (and every figure)
   runs without refitting.

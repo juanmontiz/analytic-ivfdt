@@ -2,7 +2,7 @@
 
 Scripts that build the main-text Figs. 1–5 and the Supplementary figures from the
 saved outputs of `../neuro_HCP/`, `../neuro_WakeSleep/` and `../markets/` (or from the
-derived-data archive on Zenodo, DOI `ZENODO_DOI_PLACEHOLDER`, unpacked at the same paths).
+derived-data archive on Zenodo, DOI [10.5281/zenodo.24835553](https://doi.org/10.5281/zenodo.24835553), unpacked at the same paths).
 
 Install the dependencies in their own environment (`pip install -r requirements.txt`);
 `build_fig2.py` and `build_fig3.py` also call the **Inkscape** command-line tool (≥ 1.0).

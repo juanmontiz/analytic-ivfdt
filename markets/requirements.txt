@@ -1,0 +1,27 @@
+# Python dependencies for FDT_Markets_OU_Sliding-Windows.
+# Versions below are floors verified working in this repo (2026-09-01);
+# install with: pip install -r requirements.txt
+
+# --- Core numerical / statistical stack ---
+numpy>=2.3.5
+pandas>=3.0.3
+scipy>=1.17.1
+statsmodels>=0.14.6
+
+# --- Plotting ---
+matplotlib>=3.10.8
+
+# --- Data acquisition (0_load_financial_data.py) ---
+yfinance>=1.7.0
+
+# --- Notebook execution / display ---
+ipython>=9.12.0
+nbformat>=5.10.4
+papermill>=2.7.0
+
+# --- Markdown table rendering (pandas.DataFrame.to_markdown, used by
+#     node_crisis_influence.py and app_holdout_validation_appendix.py) ---
+tabulate>=0.10.0
+
+# --- Test suite (tests/) ---
+pytest>=9.1.1

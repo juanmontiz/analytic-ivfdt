@@ -1,0 +1,51 @@
+# Staging notes (not for the public repository)
+STAGING_REPORT.md
+
+# ---------------------------------------------------------------------------
+# Data and generated results: the repository ships code, not data.
+# Raw/derived data: see README (Zenodo, HCP, on request).
+# ---------------------------------------------------------------------------
+*.mat
+*.npy
+*.npz
+*.pkl
+*.nii
+*.nii.gz
+*.annot
+
+# data folders
+data/
+**/data/
+neuro_HCP/Hopf_params_subjects_dk62/
+neuro_HCP/06_null_distribution/Hopf_params_subjects_dk62/
+neuro_HCP/FDT_Metrics_HCP/
+neuro_WakeSleep/Hopf_params_subjects_WakeSleep/
+neuro_WakeSleep/FDT_Metrics_WakeSleep/
+
+# stage outputs
+**/output/
+**/output_*/
+**/Results_Stationarity/
+**/secondary_tests/Results/
+markets/Results_*/
+**/logs/
+*.log
+
+# generated figures (figure scripts write next to themselves)
+*.pdf
+*.png
+*.svg
+# figure assets are user-provided (see figures/README.md)
+
+# caches / editors / agents
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.claude/
+.codex/
+.qwen/
+.superpowers/
+.venv/
+*.egg-info/
+.DS_Store

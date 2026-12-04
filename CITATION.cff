@@ -1,0 +1,72 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the paper."
+title: "analytic-ivfdt: code for 'Closed-form quantification of nonequilibrium in linear Langevin systems'"
+abstract: >-
+  Analysis code for the closed-form integral violation of the
+  fluctuation-dissipation theorem (IV-FDT) in linear Langevin
+  (Ornstein-Uhlenbeck) systems, applied to whole-brain fMRI through a
+  linearised Hopf model (Human Connectome Project, REST1 and seven tasks;
+  wakefulness vs. deep sleep) and to equity markets in sliding windows.
+  Includes model fitting, goodness-of-fit diagnostics, the analytic IV-FDT
+  metrics, surrogate null models, probability-current analyses and the
+  figure-assembly scripts.
+type: software
+authors:
+  - given-names: "Juan Manuel"
+    family-names: "Monti"
+    email: "monti@ifir-conicet.gov.ar"
+    affiliation: "Instituto de Física Rosario (IFIR), CONICET–UNR, Rosario, Argentina"
+    orcid: "https://orcid.org/0000-0002-8652-4600"
+  - given-names: "Tomas"
+    family-names: "Berjaga-Buisan"
+    affiliation: "Center for Brain and Cognition, Universitat Pompeu Fabra, Barcelona, Spain"
+    orcid: "https://orcid.org/0009-0008-4709-6317"
+  - given-names: "Sebastian M."
+    family-names: "Geli"
+    affiliation: "Center for Brain and Cognition, Universitat Pompeu Fabra, Barcelona, Spain"
+    orcid: "https://orcid.org/0000-0002-5594-5533"
+  - given-names: "Yonatan"
+    family-names: "Sanz Perl"
+    affiliation: "Center for Brain and Cognition, Universitat Pompeu Fabra, Barcelona, Spain"
+    orcid: "https://orcid.org/0000-0002-1270-5564"
+  - given-names: "Morten L."
+    family-names: "Kringelbach"
+    affiliation: "International Centre for Flourishing, Universities of Oxford, Aarhus and Pompeu Fabra"
+    orcid: "https://orcid.org/0000-0002-3908-6898"
+  - given-names: "Gustavo"
+    family-names: "Deco"
+    affiliation: "Computational and Theoretical Neuroscience Lab, Institut de Recerca Sant Joan de Déu (IRSJD), Esplugues de Llobregat, Spain"
+    orcid: "https://orcid.org/0000-0002-8995-7583"
+license: MIT
+repository-code: "https://github.com/juanmontiz/analytic-ivfdt"
+version: "0.1.0"
+date-released: "2026-12-04"   # update on tagged release
+keywords:
+  - fluctuation-dissipation theorem
+  - nonequilibrium
+  - Ornstein-Uhlenbeck process
+  - linear Langevin systems
+  - whole-brain model
+  - Hopf bifurcation
+  - fMRI
+  - financial markets
+
+preferred-citation:
+  type: article
+  title: "Closed-form quantification of nonequilibrium in linear Langevin systems"
+  authors:
+    - given-names: "Juan Manuel"
+      family-names: "Monti"
+    - given-names: "Tomas"
+      family-names: "Berjaga-Buisan"
+    - given-names: "Sebastian M."
+      family-names: "Geli"
+    - given-names: "Yonatan"
+      family-names: "Sanz Perl"
+    - given-names: "Morten L."
+      family-names: "Kringelbach"
+    - given-names: "Gustavo"
+      family-names: "Deco"
+  year: 2026
+  # journal: ""    # TODO: fill on acceptance
+  # doi: ""        # TODO: fill on acceptance

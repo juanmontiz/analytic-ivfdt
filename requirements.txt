@@ -1,0 +1,8 @@
+# This repository uses one Python environment per application; there is no
+# combined environment (the neuro pipelines pin pandas 2.3, markets uses pandas 3).
+# Install the file of the subfolder you want to run:
+#
+#   pip install -r neuro_HCP/requirements.txt
+#   pip install -r neuro_WakeSleep/requirements.txt
+#   pip install -r markets/requirements.txt
+#   pip install -r figures/requirements.txt     (+ Inkscape CLI)

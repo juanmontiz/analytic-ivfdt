@@ -1,0 +1,63 @@
+index,label,class,yeo7_network,yeo7_network_name
+1,left caudal anterior cingulate,cortical,4,Ventral attention
+2,left caudal middle frontal,cortical,7,Default
+3,left cuneus,cortical,1,Visual
+4,left entorhinal,cortical,5,Limbic
+5,left fusiform,cortical,1,Visual
+6,left inferior parietal,cortical,7,Default
+7,left inferior temporal,cortical,5,Limbic
+8,left isthmus cingulate,cortical,7,Default
+9,left lateral occipital,cortical,1,Visual
+10,left lateral orbitofrontal,cortical,5,Limbic
+11,left lingual,cortical,1,Visual
+12,left medial orbitofrontal,cortical,5,Limbic
+13,left middle temporal,cortical,7,Default
+14,left parahippocampal,cortical,1,Visual
+15,left paracentral,cortical,2,Somatomotor
+16,left pars opercularis,cortical,4,Ventral attention
+17,left pars orbitalis,cortical,7,Default
+18,left pars triangularis,cortical,7,Default
+19,left pericalcarine,cortical,1,Visual
+20,left postcentral,cortical,2,Somatomotor
+21,left posterior cingulate,cortical,4,Ventral attention
+22,left precentral,cortical,2,Somatomotor
+23,left precuneus,cortical,7,Default
+24,left rostral anterior cingulate,cortical,7,Default
+25,left rostral middle frontal,cortical,6,Frontoparietal
+26,left superior frontal,cortical,7,Default
+27,left superior parietal,cortical,3,Dorsal attention
+28,left superior temporal,cortical,2,Somatomotor
+29,left supramarginal,cortical,4,Ventral attention
+30,left transverse temporal,cortical,2,Somatomotor
+31,left insula,cortical,4,Ventral attention
+32,right insula,cortical,4,Ventral attention
+33,right transverse temporal,cortical,2,Somatomotor
+34,right supramarginal,cortical,4,Ventral attention
+35,right superior temporal,cortical,2,Somatomotor
+36,right superior parietal,cortical,3,Dorsal attention
+37,right superior frontal,cortical,7,Default
+38,right rostral middle frontal,cortical,6,Frontoparietal
+39,right rostral anterior cingulate,cortical,7,Default
+40,right precuneus,cortical,7,Default
+41,right precentral,cortical,2,Somatomotor
+42,right posterior cingulate,cortical,4,Ventral attention
+43,right postcentral,cortical,2,Somatomotor
+44,right pericalcarine,cortical,1,Visual
+45,right pars triangularis,cortical,6,Frontoparietal
+46,right pars orbitalis,cortical,7,Default
+47,right pars opercularis,cortical,4,Ventral attention
+48,right paracentral,cortical,2,Somatomotor
+49,right parahippocampal,cortical,1,Visual
+50,right middle temporal,cortical,7,Default
+51,right medial orbitofrontal,cortical,5,Limbic
+52,right lingual,cortical,1,Visual
+53,right lateral orbitofrontal,cortical,5,Limbic
+54,right lateral occipital,cortical,1,Visual
+55,right isthmus cingulate,cortical,7,Default
+56,right inferior temporal,cortical,5,Limbic
+57,right inferior parietal,cortical,7,Default
+58,right fusiform,cortical,1,Visual
+59,right entorhinal,cortical,5,Limbic
+60,right cuneus,cortical,1,Visual
+61,right caudal middle frontal,cortical,6,Frontoparietal
+62,right caudal anterior cingulate,cortical,4,Ventral attention

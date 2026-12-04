@@ -1,4 +1,4 @@
-"""Figure 1, version 4 (2026-12-02, coauthor round 3, point S9): the method in three panels.
+"""Figure 1: the method in three panels.
 
   a  model: a 6-node OU network with directed, asymmetric couplings (the off-diagonal part
      of Gamma), beyond nearest neighbours and with uncoupled pairs; no current drawn here
@@ -140,7 +140,7 @@ RAD = 0.18       # curvature of every arrow in the two network graphs
 
 # ── panel a: model ──────────────────────────────────────────────────────────────────
 def panel_a(ax, x0, y0, w):
-    panel_title(ax, x0, y0, 'a', 'Model')
+    panel_title(ax, x0, y0, 'a', 'Linear Langevin system')
     cx = x0 + w / 2
     p = hexagon(cx, y0 + 23.0, 13.5)
     wmax = CPL.max()
@@ -157,25 +157,38 @@ def panel_a(ax, x0, y0, w):
 
 
 # ── transition a -> b ───────────────────────────────────────────────────────────────
+# last box of the chain: one form, or both equivalent forms
+I_FORMS = {'short': r'$\mathbf{I}_\infty=\mathbf{\Gamma}^{-1}\mathbf{J}_{ss}$',
+           'both': r'$\mathbf{I}_\infty=\mathcal{V}_\infty-\frac{1}{2}\mathbf{\Gamma}^{-1}\mathbf{Q}=\mathbf{\Gamma}^{-1}\mathbf{J}_{ss}$'}
+I_FORM = 'both'
+
+
 def chain(ax, x0, y0, w):
     cx = x0 + w / 2
     steps = [r'$\mathbf{\Gamma},\ \mathbf{Q}$',
              r'$\mathbf{\Gamma}\mathcal{V}_\infty+\mathcal{V}_\infty\mathbf{\Gamma}^{\top}=\mathbf{Q}$',
              r'$\mathbf{J}_{ss}=\frac{1}{2}(\mathbf{\Gamma}\mathcal{V}_\infty-\mathcal{V}_\infty\mathbf{\Gamma}^{\top})$',
-             r'$\mathbf{I}_\infty=\mathbf{\Gamma}^{-1}\mathbf{J}_{ss}$']
+             I_FORMS[I_FORM]]
+    titles = ['drift and noise', 'stationary covariance', 'steady-state current',
+              'integral FDT violation']
     ys = [y0 + 9.0, y0 + 21.0, y0 + 33.0, y0 + 45.0]
     for k, (t, y) in enumerate(zip(steps, ys)):
         last = k == len(steps) - 1
-        ax.add_patch(mpatches.FancyBboxPatch((x0 + 0.8, y - 3.4), w - 1.6, 6.8,
+        ax.text(cx, y - 2.5, titles[k], ha='center', va='center', zorder=3,
+                fontsize=FS_S - 1.0, color=C_MODEL if last else C_GREY,
+                fontweight='bold' if last else 'normal')
+        y = y + 1.1
+        ax.add_patch(mpatches.FancyBboxPatch((x0 + 0.8, y - 5.0), w - 1.6, 8.8,
                                              boxstyle='round,pad=0,rounding_size=1.2',
                                              fc='#e8eef4' if last else 'white',
                                              ec=C_MODEL, lw=0.9 if last else 0.5, zorder=2))
         ax.text(cx, y, t, ha='center', va='center', color=C_MODEL if last else C_TXT, zorder=3,
-                fontsize=FS + 0.4 if last or k == 0 else FS_S - 0.5)
+                fontsize=(FS_S - 0.3 if I_FORM == 'both' else FS + 0.4) if last
+                else (FS + 0.4 if k == 0 else FS_S - 0.5))
         if k < 3:
-            ax.add_patch(FancyArrowPatch((cx, y + 3.6), (cx, ys[k + 1] - 3.6), arrowstyle='-|>',
+            ax.add_patch(FancyArrowPatch((cx, y + 3.9), (cx, ys[k + 1] + 1.1 - 5.1), arrowstyle='-|>',
                                          mutation_scale=6, lw=0.7, color=C_MODEL, shrinkA=0, shrinkB=0))
-    ax.text(cx, y0 + 51.5, 'zero iff detailed balance', ha='center', va='center',
+    ax.text(cx, y0 + 53.0, 'zero iff detailed balance', ha='center', va='center',
             fontsize=FS_S - 0.4, color=C_GREY)
 
 

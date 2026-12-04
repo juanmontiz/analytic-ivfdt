@@ -1,26 +1,82 @@
-# Analytical FDT Applications
+<div align="center">
 
-Code accompanying the manuscript
+# analytic-ivfdt
+
+**Closed-form fluctuation–dissipation violation for linear Langevin systems: measure nonequilibrium from spontaneous fluctuations, with no perturbation and no simulation.**
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Python ≥ 3.10](https://img.shields.io/badge/python-%E2%89%A5%203.10-3776AB.svg?logo=python&logoColor=white)](#installation)
+[![Paper](https://img.shields.io/badge/paper-in%20preparation-lightgrey.svg)](#citation)
+
+</div>
+
+Code accompanying
 
 > J. M. Monti, T. Berjaga-Buisan, S. M. Geli, Y. Sanz Perl, M. L. Kringelbach, G. Deco,
-> *Closed-form quantification of nonequilibrium in linear Langevin systems* (2026, in preparation).
+> **Closed-form quantification of nonequilibrium in linear Langevin systems** (2026, in preparation).
 
-For a linear Langevin (Ornstein–Uhlenbeck) system the integral violation of the
-fluctuation–dissipation theorem has a closed form,
+<p align="center">
+  <img src="docs/img/Figure_1.png" width="860" alt="Figure 1: from the fitted drift and noise matrices to the closed-form FDT violation, its magnitude and its direction">
+</p>
 
-$$\mathbf{I}_\infty = \boldsymbol{\mathcal V}_\infty - \tfrac{1}{2}\,\boldsymbol{\Gamma}^{-1}\mathbf{Q},$$
+## The idea in one equation
 
-computable directly from the fitted drift and noise matrices, without simulation or
-perturbation experiments. This repository applies it to two empirical systems:
+For a linear Langevin (Ornstein–Uhlenbeck) system $\dot{\mathbf x} = -\boldsymbol\Gamma\mathbf x + \boldsymbol\eta(t)$, $\langle\boldsymbol\eta(t)\boldsymbol\eta^\top(s)\rangle = \mathbf Q\,\delta(t-s)$,
+the time-integrated violation of the fluctuation–dissipation theorem is
 
-| Directory | Application | Model |
-|---|---|---|
-| [`neuro_HCP/`](neuro_HCP/README.md) | Whole-brain fMRI, Human Connectome Project (968 subjects; REST1 + 7 tasks), Desikan–Killiany 62-region parcellation | Linearised Hopf (Stuart–Landau) model with fitted effective connectivity |
-| [`neuro_WakeSleep/`](neuro_WakeSleep/README.md) | Whole-brain fMRI, wakefulness (W) vs. deep sleep (N3), DK62 | Same pipeline as `neuro_HCP/` |
-| [`markets/`](markets/README.md) | Daily log-returns of US equities (S&P 500 constituents, curated 11/22-stock GICS panels, 1985–present) in sliding windows | Multivariate OU fitted per window |
-| [`figures/`](figures/README.md) | Assembly scripts for main Figs. 1–5 and the Supplementary figures | — |
+$$\mathbf{I}_\infty \;=\; \boldsymbol{\mathcal V}_\infty - \tfrac{1}{2}\,\boldsymbol{\Gamma}^{-1}\mathbf{Q} \;=\; \boldsymbol{\Gamma}^{-1}\mathbf{J}_{ss},$$
+
+where $\boldsymbol{\mathcal V}_\infty$ is the stationary covariance and $\mathbf J_{ss}$ the steady-state probability current.
+It vanishes exactly at detailed balance and is computed directly from the fitted model. One matrix gives
+
+| Readout | What it measures |
+|---|---|
+| total violation $I^{\mathrm{RMS}}_{\mathrm{tot}}$ | how far the system is from equilibrium |
+| $\rho_{\mathrm{brk}} \in [0,1]$ | directional share of the violation (skew vs. symmetric part) |
+| $\tilde{\mathbf J}_{ss}$ | direction of probability flow between variables or networks |
+| $\boldsymbol\chi_\infty$, perturbability maps | static susceptibility and FDT-perturbability, without applying any perturbation |
+
+## Quick start
+
+The core computation needs only NumPy and SciPy:
+
+```python
+import numpy as np
+from scipy.linalg import solve_continuous_lyapunov
+
+# dx = -Gamma x dt + dW,  <dW dW^T> = Q dt   (Gamma Hurwitz-stable)
+rng = np.random.default_rng(0)
+n = 5
+C = 0.3 * rng.standard_normal((n, n))           # asymmetric coupling
+Gamma = np.eye(n) - C
+Q = np.eye(n)
+
+V = solve_continuous_lyapunov(Gamma, Q)         # Gamma V + V Gamma^T = Q
+J = Gamma @ V - 0.5 * Q                         # steady-state probability current (antisymmetric)
+I = V - 0.5 * np.linalg.solve(Gamma, Q)         # integral FDT violation, closed form
+
+assert np.allclose(I, np.linalg.solve(Gamma, J))    # I_inf = Gamma^{-1} J_ss
+I_sym, I_skew = 0.5 * (I + I.T), 0.5 * (I - I.T)
+rho_brk = np.linalg.norm(I_skew) / (np.linalg.norm(I_skew) + np.linalg.norm(I_sym))
+print(f"||I_inf|| = {np.linalg.norm(I):.3f},  rho_brk = {rho_brk:.3f}")
+# ||I_inf|| = 0.926,  rho_brk = 0.535
+```
+
+The full implementation (variance-normalised $\mathbf I^{(\mathrm{var})}_\infty$, node, global and network-block metrics,
+permutation tests, perturbability) is in `neuro_HCP/src/fdt/` (`ivfdt_metrics.py`, `dij_pj.py`).
+
+## What is in this repository
+
+| | Directory | Application | Model |
+|---|---|---|---|
+| 🧠 | [`neuro_HCP/`](neuro_HCP/README.md) | Whole-brain fMRI, Human Connectome Project (968 subjects; REST1 + 7 tasks), Desikan–Killiany 62-region parcellation | Linearised Hopf (Stuart–Landau) model with fitted effective connectivity |
+| 😴 | [`neuro_WakeSleep/`](neuro_WakeSleep/README.md) | Whole-brain fMRI, wakefulness (W) vs. deep sleep (N3), DK62 | Same pipeline as `neuro_HCP/` |
+| 📈 | [`markets/`](markets/README.md) | Daily log-returns of US equities (S&P 500 constituents, curated 11/22-stock GICS panels, 1985–present) in sliding windows | Multivariate OU fitted per window |
+| 🖼️ | [`figures/`](figures/README.md) | Assembly scripts for main Figs. 1–5 and the Supplementary figures | — |
 
 Each subdirectory keeps its own README(s) with the stage-by-stage documentation.
+
+**Contents:** [Installation](#installation) · [Data](#data) · [Pipeline order](#pipeline-order) · [Reproducing the figures](#reproducing-the-figures) · [License](#license) · [Citation](#citation)
 
 ## Installation
 
@@ -68,6 +124,9 @@ folder (git-ignored); the markets notebooks write to
 
 ## Pipeline order
 
+<details>
+<summary>Stage-by-stage order of the neuro and markets pipelines</summary>
+
 ### Neuro (HCP and Wake/Sleep — same numbering)
 
 | Stage | What it does |
@@ -97,7 +156,12 @@ See `neuro_HCP/README.md` ("Run order") for the exact commands.
 `*_Appendix_Financial_Crises.ipynb`, `*_Appendix_Holdout_Validation.ipynb`,
 `*_Appendix_Node_Crisis_Influence.ipynb`. See `markets/README.md` and `markets/QUICKSTART.md`.
 
+</details>
+
 ## Reproducing the figures
+
+<details>
+<summary>Script and inputs for every figure of the paper</summary>
 
 All figure scripts read the saved outputs of the stages above (or the Zenodo archive placed at the same paths).
 
@@ -108,16 +172,21 @@ All figure scripts read the saved outputs of the stages above (or the Zenodo arc
 | Fig. 3 (probability current, influence) | `figures/Figure_3/make_flux_panels.py`, `make_chords.py` → `build_fig3.py` | `07_J_flux/output/`, `08_influence_susceptibility/output/` of both neuro datasets |
 | Fig. 4 (markets, crises) | `figures/Figure_4/make_fig4.py` | markets sliding-window `.npz` (TICKERS_1985_2_GICS) |
 | Fig. 5 (markets, node-level precursors) | `figures/Figure_5/make_fig5.py` | markets `.npz` + `markets/node_crisis_influence.py` |
-| Supplementary Figs. 1–14 | `figures/Figure_SM_N/make_figSMN.py` (shared style/paths in `figures/sm_style.py`) | stage outputs listed in each script's docstring |
+| Supplementary Figs. 1–15 | `figures/Figure_SM_N/make_figSMN.py` (shared style/paths in `figures/sm_style.py`) | stage outputs listed in each script's docstring |
 
 Run each script from its own folder, e.g. `cd figures/Figure_4 && python make_fig4.py`.
 Figs. 2 and 3 need two manual steps (pointing the Fig. 2 scripts at the metrics files and
 copying the panel PDFs into place); they are written out in [`figures/README.md`](figures/README.md).
 
-## License and citation
+</details>
 
-Code: MIT License (see `LICENSE`). The data the code operates on are not covered by
+## License
+
+Code: MIT License (see [`LICENSE`](LICENSE)). The data the code operates on are not covered by
 this licence and keep their own terms (HCP Data Use Terms; Wake/Sleep data-sharing
 agreement; Yahoo Finance terms for downloaded prices).
 
-Please cite the paper and the software; see `CITATION.cff`.
+## Citation
+
+If you use this code, please cite the paper and the software; machine-readable metadata are in
+[`CITATION.cff`](CITATION.cff) (GitHub's *Cite this repository* button uses it).

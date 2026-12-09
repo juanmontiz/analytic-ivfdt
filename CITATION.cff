@@ -42,6 +42,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.24835553"
     description: "Derived data (fitted parameters, IV-FDT metrics, figure source data)"
+  - type: doi
+    value: "10.48550/arXiv.2612.12076"
+    description: "Preprint, arXiv:2612.12076"
 repository-code: "https://github.com/juanmontiz/analytic-ivfdt"
 version: "0.1.0"
 date-released: "2026-12-04"   # update on tagged release
@@ -72,5 +75,10 @@ preferred-citation:
     - given-names: "Gustavo"
       family-names: "Deco"
   year: 2026
+  identifiers:
+    - type: doi
+      value: "10.48550/arXiv.2612.12076"
+      description: "arXiv:2612.12076"
+  url: "https://arxiv.org/abs/2612.12076"
   # journal: ""    # TODO: fill on acceptance
   # doi: ""        # TODO: fill on acceptance

@@ -6,7 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Python ≥ 3.10](https://img.shields.io/badge/python-%E2%89%A5%203.10-3776AB.svg?logo=python&logoColor=white)](#installation)
-[![Paper](https://img.shields.io/badge/paper-in%20preparation-lightgrey.svg)](#citation)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.12076-B31B1B.svg)](https://arxiv.org/abs/2612.12076)
 [![Data DOI](https://img.shields.io/badge/data%20DOI-10.5281%2Fzenodo.24835553-1682D4.svg)](https://doi.org/10.5281/zenodo.24835553)
 
 </div>
@@ -14,7 +14,7 @@
 Code accompanying
 
 > J. M. Monti, T. Berjaga-Buisan, S. M. Geli, Y. Sanz Perl, M. L. Kringelbach, G. Deco,
-> **Closed-form quantification of nonequilibrium in linear Langevin systems** (2026, in preparation).
+> **Closed-form quantification of nonequilibrium in linear Langevin systems**, arXiv:[2612.12076](https://arxiv.org/abs/2612.12076) (2026).
 
 <p align="center">
   <img src="docs/img/Figure_1.png" width="860" alt="Figure 1: from the fitted drift and noise matrices to the closed-form FDT violation, its magnitude and its direction">
@@ -191,3 +191,14 @@ agreement; Yahoo Finance terms for downloaded prices).
 
 If you use this code, please cite the paper and the software; machine-readable metadata are in
 [`CITATION.cff`](CITATION.cff) (GitHub's *Cite this repository* button uses it).
+
+```bibtex
+@article{Monti2026ClosedForm,
+  title   = {Closed-form quantification of nonequilibrium in linear {Langevin} systems},
+  author  = {Monti, Juan Manuel and Berjaga-Buisan, Tomas and Geli, Sebastian M. and
+             Sanz Perl, Yonatan and Kringelbach, Morten L. and Deco, Gustavo},
+  journal = {arXiv preprint arXiv:2612.12076},
+  year    = {2026},
+  doi     = {10.48550/arXiv.2612.12076}
+}
+```

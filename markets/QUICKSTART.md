@@ -108,7 +108,7 @@ No code changes needed elsewhere — everything downstream reads from this block
 ## Module Architecture
 
 ```
-0_load_financial_data.py    ← Load NYSE/S&P daily prices (yfinance), convert to log-returns
+0_load_financial_data.py    ← Load US (S&P 500) daily prices (yfinance), convert to log-returns
 1_ts_processing.py          ← Align, demean/detrend/bandpass (causal + non-causal paths), plot, persist
 2_stationarity_checks.py    ← ADF / KPSS / ERS unit-root tests
 3_ou_parameters_fitting.py  ← Fit OU model (5 estimators) or VAR(p)

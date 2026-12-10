@@ -296,7 +296,7 @@ threshold prevents this.
 
 | Set | `date_start` | Ticker that constrains the start | Reason |
 |-----|-------------|--------------------------------|--------|
-| `TICKERS_1985_*` | `1985-01-01` | All | Pre-1985 NYSE listings; all tickers have continuous data |
+| `TICKERS_1985_*` | `1985-01-01` | All | Pre-1985 US listings; all tickers have continuous data |
 | `TICKERS_1995_*` | `1995-01-01` | LIN | LIN (Praxair lineage) data begins Jun 1992 — 2.5 years of history by 1995, well within missing threshold |
 | `TICKERS_2005_*` | `2005-01-01` | GOOGL | IPO Aug 2004 → only ~4 months missing from Jan 2005 (~2% of window, below 5% threshold) |
 | `TICKERS_2015_*` | `2015-01-01` | META | IPO May 2012 → 2.5 years of history by Jan 2015, well within missing threshold |

@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-0_load_financial_data.py — NYSE Stock Price Data Loader
+0_load_financial_data.py — US Stock Price Data Loader
 =========================================================
 
-Downloads and prepares NYSE stock daily closing price time series
+Downloads and prepares US stock daily closing price time series
 for IV-FDT analysis, computing log-returns suitable for stationarity
 testing and OU parameter estimation.
 
@@ -1334,7 +1334,7 @@ DEFAULT_TICKERS: list = TICKERS_1985_2_GICS
 
 # Recommended start dates for each ticker set — ensures all tickers have data
 # from that date (no >5% NaN, no premature dropout by load_financial_series).
-#   TICKERS_1985_* : all pre-1985 NYSE listings                → 1985-01-01
+#   TICKERS_1985_* : all pre-1985 US listings                → 1985-01-01
 #   TICKERS_1995_* : LIN data via Praxair lineage from 1992    → 1995-01-01
 #   TICKERS_2005_* : GOOGL (IPO Aug 2004) has ~2% NaN from Jan 2005 → 2005-01-01
 #   TICKERS_2015_* : META (IPO May 2012) → 2015-01-01 (3 years of history → 0 % NaN)
@@ -1379,7 +1379,7 @@ def _download_yfinance(tickers, date_start=None, date_end=None):
 
     # yfinance default (no start) = last 30 days only.
     # Use 1980-01-01 as the default start to capture all available history
-    # (most large-cap NYSE stocks have data back to the early 1980s).
+    # (most large-cap US stocks have data back to the early 1980s).
     kw = {'start': date_start if date_start else '1980-01-01'}
     if date_end:
         kw['end'] = date_end
@@ -1419,7 +1419,7 @@ def load_financial_series(
     cache_path=None,
 ):
     """
-    Load NYSE stock data and prepare it for IV-FDT analysis.
+    Load US stock data and prepare it for IV-FDT analysis.
 
     Parameters
     ----------

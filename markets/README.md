@@ -31,7 +31,7 @@
 
 ## Overview
 
-This is a clean, production-ready implementation of the **Integral Violation of the Fluctuation-Dissipation Theorem (IV-FDT)** framework for analyzing multivariate financial (NYSE/S&P 500) time series with a fully causal preprocessing/window pipeline. The code is organized into modular, self-contained components with minimal dependencies and no dead code.
+This is a clean, production-ready implementation of the **Integral Violation of the Fluctuation-Dissipation Theorem (IV-FDT)** framework for analyzing multivariate financial (US equities, S&P 500 constituents) time series with a fully causal preprocessing/window pipeline. The code is organized into modular, self-contained components with minimal dependencies and no dead code.
 
 **Total codebase: ~6,750 lines of Python (11 core modules + 3 runner scripts)**
 
@@ -48,7 +48,7 @@ that plug into steps 3–4 of the sliding-window loop.
 ### **0. Data Loading**
 
 #### **`0_load_financial_data.py`** (~44 KB)
-**Data loading for NYSE stock daily closing prices**
+**Data loading for US stock daily closing prices**
 
 Provides data loader, ticker lists, and sector-mapping utilities:
 - `load_financial_series(tickers, date_start, date_end, source, use_returns)` — Download from Yahoo Finance (yfinance) or read bundled CSV; returns log-returns by default
@@ -359,7 +359,7 @@ This removes dependence on signal amplitude and units.
 
 ```
 markets/
-├── 0_load_financial_data.py                          # Data loader — NYSE/S&P stocks
+├── 0_load_financial_data.py                          # Data loader — US (S&P 500) stocks
 ├── 0_README_Financial_Data_TS.md                     # Technical docs — financial data
 ├── 1_ts_processing.py                                # Time series preprocessing (causal + non-causal paths)
 ├── 1_README_TS_Processing.md                         # Causal-vs-offline discussion (start here)

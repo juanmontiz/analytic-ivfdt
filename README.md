@@ -126,7 +126,7 @@ folder (git-ignored); the markets notebooks write to
 ## Pipeline order
 
 <details>
-<summary>Stage-by-stage order of the neuro and markets pipelines</summary>
+<summary>Stage-by-stage order of the neuro and markets pipelines.</summary>
 
 ### Neuro (HCP and Wake/Sleep — same numbering)
 
